@@ -1,6 +1,6 @@
 # Griwesh
 
-> [!Link]
+>[!Info] Link
 > <https://bake-street.com/en/griwech-algerian-pastry/>
 
 FOR THE DOUGH:
