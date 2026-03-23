@@ -1,4 +1,4 @@
-# Foccacia pizza
+# Focaccia pizza
 
 >[!info] Link
 > <https://www.thekitchn.com/focaccia-pizza-recipe-23076612>
