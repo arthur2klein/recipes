@@ -6,21 +6,21 @@
 
 ## Pâte
 
-- [ ] 500g farine
-- [ ] 200g beurre fondu
-- [ ]  80g sucre
-- [ ]   1   pincée sel
-- [ ]   3g levure chimique
-- [ ]  30g eau de fleur d’oranger
-- [ ] 120g eau
+- [ ] 250g farine
+- [ ] 100g beurre fondu
+- [ ]  40g sucre
+- [ ]   2g sel
+- [ ]   2g levure chimique
+- [ ]  15g eau de fleur d’oranger
+- [ ]  60g eau
 
 -> reposer 30 minutes
 
 ## Farce
 
-- [ ] 210g dattes
-- [ ]  30g poudre d'amande
-- [ ]  25g beurre
+- [ ] 105g dattes dénoyautées
+- [ ]  15g poudre d'amande
+- [ ]  12g beurre
 - [ ]   2g cannelle
 - [ ]   2g eau de fleur d'oranger
 
