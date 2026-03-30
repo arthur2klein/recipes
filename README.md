@@ -4,6 +4,7 @@
 
 - [Chicken Spinach](chicken_spinach.md)
 - [Focaccia Pizza](focaccia_pizza.md)
+- [Rechta](rechta.md)
 
 ## Desserts
 
@@ -19,3 +20,4 @@
 - [Msemen](msemen.md)
 - [Qalb el Ouz](qalb_el-ouz.md)
 - [Qatayef](qatayef.md)
+- [Tamina](tamina.md)

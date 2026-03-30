@@ -7,8 +7,8 @@
 
 -> heat until toasted and set aside
 
-- [ ]  45g butter
-- [ ]  30g honey
+- [ ]  80g butter
+- [ ]  70g honey
 
 -> melt butter, add honey off heat  
 -> add back the semolina  
