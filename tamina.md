@@ -5,11 +5,11 @@
 
 - [ ] 180g semolina
 
--> heat until toasted and set aside
+> - heat until toasted and set aside
 
 - [ ]  80g butter
 - [ ]  70g honey
 
--> melt butter, add honey off heat  
--> add back the semolina  
--> pour into dish decorated (eg with cinnamon pattern)
+> - melt butter, add honey off heat  
+> - add back the semolina  
+> - pour into dish decorated (eg with cinnamon pattern)

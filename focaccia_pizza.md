@@ -10,7 +10,7 @@
 - [ ]   3g yeast
 - [ ] 140g lukewarm water
 - [ ]  15g oil
--> room temperature 2h + fridge 8-24h + 25 minutes in oiled dish
+> - room temperature 2h + fridge 8-24h + 25 minutes in oiled dish
 
 ## Sauce
 
@@ -27,4 +27,4 @@
 - [ ] 10g Parmesan cheese
 - [ ]  1  large fresh basil leaves
 
--> 180°C 20min
+> - 180°C 20min

@@ -13,8 +13,8 @@
 - [ ]   3g vanille
 - [ ]   1  oeufs
 
--> former une pate souple  
--> former 16 petites boules
+> - former une pate souple  
+> - former 16 petites boules
 
 ## Décor
 
@@ -22,6 +22,6 @@
 - [ ]  60g amandes crues concassées ou effilées
 - [ ]   8  cerises confites (1/2 par boule)
 
--> badigeaonner avec l'oeuf, mettre dans les amandes effilées, faire une indentation, et mettre une demi-cerise
+> - badigeaonner avec l'oeuf, mettre dans les amandes effilées, faire une indentation, et mettre une demi-cerise
 
--> 165°C 20-25min
+> - 165°C 20-25min

@@ -7,7 +7,7 @@
 - [ ] salt & pepper,
 - [ ]  8g all purpose flour,
 - [ ]     oil.
--> until 73°C
+> - until 73°C
 
 - [ ]  8g butter,
 - [ ]  1  cloves garlic

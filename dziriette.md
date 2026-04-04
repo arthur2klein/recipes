@@ -22,8 +22,8 @@
 - [ ]  1/2 egg for brushing
 - [ ]      Whole blanched almond for garnish
 
--> chill both 1h, then form and chill 2h
--> 180°C 20min
+> - chill both 1h, then form and chill 2h
+> - 180°C 20min
 
 ## Syrup
 

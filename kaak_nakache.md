@@ -14,7 +14,7 @@
 - [ ]  15g eau de fleur d’oranger
 - [ ]  60g eau
 
--> reposer 30 minutes
+> - reposer 30 minutes
 
 ## Farce
 
@@ -24,13 +24,13 @@
 - [ ]   2g cannelle
 - [ ]   2g eau de fleur d'oranger
 
--> cuire les dattes 15 minutes à la vapeur  
--> mélanger le tout
+> - cuire les dattes 15 minutes à la vapeur  
+> - mélanger le tout
 
--> former des long boudins  
--> étaler la pâte finement avec une largeur de la longueur de boudin  
--> enrouler la pâte pour enfermer le boudin et couper la pâte à cet endroit  
--> former un anneau avec le boudin et pincer pour fermer  
--> décorer à l'aide d'une pince  
+> - former des long boudins  
+> - étaler la pâte finement avec une largeur de la longueur de boudin  
+> - enrouler la pâte pour enfermer le boudin et couper la pâte à cet endroit  
+> - former un anneau avec le boudin et pincer pour fermer  
+> - décorer à l'aide d'une pince  
 
--> 180°C 20min
+> - 180°C 20min

@@ -6,6 +6,6 @@
 - [ ] 450g milk,
 - [ ]  40g sucre,
 - [ ]  25g rice flour,
--> medium heat
+> - medium heat
 - [ ]  15g rose water,
 - [ ]   3g cinnamon

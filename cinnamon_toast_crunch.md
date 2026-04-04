@@ -18,4 +18,4 @@
 - [ ] 23g granulated sugar
 - [ ]  4g cinnamon
 
--> 10min 180°C
+> - 10min 180°C

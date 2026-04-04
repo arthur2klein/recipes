@@ -13,7 +13,7 @@
 - [ ]   2g d’arome d'amandes,
 - [ ]   7g d’eau de fleur d’oranger.
 
-->180°C 18minutes
+> -180°C 18minutes
 
 ## Sirop
 

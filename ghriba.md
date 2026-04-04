@@ -7,7 +7,7 @@
 - [ ]   3g baking powder
 - [ ]   1g salt
 
--> set aside
+> - set aside
 
 - [ ] 112g almond flour or ground blanched almonds
 - [ ]  50g granulated sugar
@@ -16,8 +16,8 @@
 
 - [ ]   1  large eggs room temperature
 
--> add three parts together
+> - add three parts together
 
 - [ ]  30g powdered sugar for coating
 
--> 180°C 13min
+> - 180°C 13min

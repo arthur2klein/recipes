@@ -10,8 +10,8 @@
 - [ ]  65g butter softened
 - [ ]   3g vanilla extract
 
--> roll and cut into diamond, make an indent
--> 160°C 15min
+> - roll and cut into diamond, make an indent
+> - 160°C 15min
 
 ## Coating
 
