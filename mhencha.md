@@ -1,6 +1,6 @@
 # Almond Mhencha
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://www.mymoroccanfood.com/home/almond-mhencha>
 
 ## Almond paste

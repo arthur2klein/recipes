@@ -1,6 +1,6 @@
 # Msemen
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://www.linsfood.com/msemen-moroccan-pancake-rghaif/>
 
 ## Dough

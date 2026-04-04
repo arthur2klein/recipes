@@ -1,6 +1,6 @@
 # Tcharek el Ariane
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://gourmandiseassia.fr/tcharek-el-aryane-aux-amandes/>  
 
 ## Pâte

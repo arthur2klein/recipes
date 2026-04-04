@@ -1,6 +1,6 @@
 # Chicken and spinach
 
-> [!INFO] Recipe
+> [!NOTE] Recipe
 > <https://www.joyousapron.com/creamy-spinach-chicken/#recipe>
 
 - [ ]  1  pieces chicken,

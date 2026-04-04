@@ -1,6 +1,6 @@
 # Atayef
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://creationhloua.com/blog/recette-atayef-crepe-libanaise.html>
 
 ## Crème

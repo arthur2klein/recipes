@@ -1,6 +1,6 @@
 # Cinnamon Toast Crunch
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://feedingtinybellies.com/homemade-cinnamon-toast-crunch/#wprm-recipe-container-10227>
 
 ## Cereal Base

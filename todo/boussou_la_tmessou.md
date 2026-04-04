@@ -1,6 +1,6 @@
 # Boussou la Tmessou
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://tarasmulticulturaltable.com/boussou-la-tmessou/>
 
 ## Dough

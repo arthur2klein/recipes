@@ -1,6 +1,6 @@
 # Kaak nakache
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://perledoree.fr/blogs/news/kaak-nakache-aux-dattes-la-recette-originale-de-bejaia>  
 > <http://youtube.com/watch?v=-_COjJo2wVU>
 

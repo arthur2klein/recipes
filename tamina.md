@@ -1,6 +1,6 @@
 # Tamina
 
-> [!INFO] Link
+> [!NOTE] Link
 > <https://www.food.com/recipe/tamina-algerian-toasted-semolina-honey-sweet-373143>
 
 - [ ] 180g semolina
