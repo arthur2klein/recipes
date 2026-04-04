@@ -1,6 +1,6 @@
 # Rechta
 
->[!Info] Recipe
+> [!INFO] Recipe
 > <https://www.myexcellentdegustations.com/%F0%9F%87%A9%F0%9F%87%BF-algerian-homemade-rechta-noodles/>
 
 ## Pasta

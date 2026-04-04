@@ -1,6 +1,6 @@
 # Dziriette
 
->[!Info] Link
+> [!INFO] Link
 > <https://www.myexcellentdegustations.com/%F0%9F%87%A9%F0%9F%87%BF-algerian-almond-filled-cookies-dziriettes/>
 
 ## Dough

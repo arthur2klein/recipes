@@ -1,6 +1,6 @@
 # Mchewek
 
->[!Info] Link
+> [!INFO] Link
 > <https://gateauetcuisinerachida.com/mchewek-petits-fours-algeriens-aux-amandes/>  
 
 ## Main

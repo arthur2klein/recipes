@@ -1,6 +1,6 @@
 # Makrout el Louz
 
->[!link] Recipe
+> [!INFO] Recipe
 > <https://gateauetcuisinerachida.com/makrout-el-louz-gateau-algerien/>
 
 ## Makrouts

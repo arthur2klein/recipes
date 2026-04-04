@@ -1,6 +1,6 @@
 # Ghriba
 
->[!Info] Link
+> [!INFO] Link
 > <https://parsleyandicing.com/moroccan-cookies/#recipe>
 
 - [ ]  42g all purpose flour

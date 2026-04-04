@@ -1,6 +1,6 @@
 # Focaccia pizza
 
->[!info] Link
+> [!INFO] Link
 > <https://www.thekitchn.com/focaccia-pizza-recipe-23076612>
 
 ## Dough

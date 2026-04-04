@@ -1,6 +1,6 @@
 # Qalb el-ouz
 
->[!info] Lien
+> [!INFO] Lien
 > <https://www.amourdecuisine.fr/article-qalb-el-louz-kalb-elouz-gateau-coeur-d-amandes.html>
 
 ## Main
