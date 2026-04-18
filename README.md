@@ -2,6 +2,7 @@
 
 ## Main dish
 
+- [Chakchouka](chakchouka.md)
 - [Chicken Spinach](chicken_spinach.md)
 - [Focaccia Pizza](focaccia_pizza.md)
 - [Rechta](rechta.md)
