@@ -6,10 +6,10 @@
 - [ ] 90g flour
 - [ ] 75g oat
 - [ ] 65g sugar
-- [ ]  4g baking powder
+- [ ]  3g baking powder
 - [ ]  1g baking soda
 - [ ]  2g cinnamon
-- [ ]  1g sugar
+- [ ]  1g salt
 - [ ] 60g milk
 - [ ] 30g oil
 - [ ]  1  egg
