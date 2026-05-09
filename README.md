@@ -9,11 +9,13 @@
 
 ## Desserts
 
+- [Caramel au beurre salé](caramel.md)
 - [Cinnamon Toast Crunch](cinnamon_toast_crunch.md)
 - [Dziriette](dziriette.md)
 - [Ghriba](ghriba.md)
 - [Griwech](griwech.md)
 - [Kaak Nakache](kaak_nakache.md)
+- [Macarons](macarons.md)
 - [Makrout el Louz](makrout_el_louz.md)
 - [Mchewek](mchewek.md)
 - [Mhalbi](mhalbi.md)
