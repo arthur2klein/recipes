@@ -16,8 +16,7 @@
 > - Continuer à cuire en remuant jusqu'à 110°C
 > - Retirer du feu
 
-- [ ] 12g beurre
-- [ ]  2g sel
+- [ ] 14g beurre
 
 > - Incorporer
 > - Laisser refroidir
