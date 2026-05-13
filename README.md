@@ -4,6 +4,7 @@
 
 - [Chakchouka](chakchouka.md)
 - [Chicken Spinach](chicken_spinach.md)
+- [Chicken Tzatziki](chicken_tzatziki.md)
 - [Focaccia Pizza](focaccia_pizza.md)
 - [Rechta](rechta.md)
 
