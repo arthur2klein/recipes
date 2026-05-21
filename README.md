@@ -6,6 +6,7 @@
 - [Chicken Spinach](chicken_spinach.md)
 - [Chicken Tzatziki](chicken_tzatziki.md)
 - [Focaccia Pizza](focaccia_pizza.md)
+- [Mac and Cheese](mac_and_cheese.md)
 - [Rechta](rechta.md)
 
 ## Desserts
