@@ -8,6 +8,7 @@
 - [Focaccia Pizza](focaccia_pizza.md)
 - [Mac and Cheese](mac_and_cheese.md)
 - [Rechta](rechta.md)
+- [Tikourbabine](tikourbabine.md)
 
 ## Desserts
 
