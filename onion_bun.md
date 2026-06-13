@@ -5,22 +5,22 @@
 
 ## Browned onions
 
-- [ ] 1 tablespoon oil
-- [ ] 1 tablespoon butter
-- [ ] 2 onions diced
-- [ ] 1 teaspoon dried thyme
+- [ ]   8g oil
+- [ ]   8g butter
+- [ ]   1  onions diced
+- [ ]   3g thyme
 
 > - Cook ~20min
 
 ## Dough
 
-- [ ] 4 ½ cups all-purpose flour 500 grams
-- [ ] 1 ½ teaspoons instant yeast
-- [ ] 1 tablespoon sugar
-- [ ] 1 ½ teaspoons salt
-- [ ] 1 teaspoon onion powder
+- [ ] 250g flour
+- [ ]   4g yeast
+- [ ]   8g sugar
+- [ ]   4g salt
+- [ ]   3g onion powder
 
-- [ ] 1 ¼ cups milk warm, I use almond milk
+- [ ] 150g warm milk
 
 > - Combine with 3/4 of the [Browned onions](<onion_bun#Browned onions>)
 > - Kneed the dough
