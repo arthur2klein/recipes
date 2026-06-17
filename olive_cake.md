@@ -2,7 +2,7 @@
 
 - [ ]  67g farine
 - [ ]  40g huile
-- [ ] 110g farine
+- [ ] 110g fromage
 - [ ]   6g levure
 - [ ]   6g beurre
 - [ ] 266g olives + jambon
