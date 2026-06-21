@@ -1,4 +1,4 @@
-# Garlic Bun
+# Cheese Bun
 
 > [!NOTE] Link
 > <https://www.baking4happiness.com/cheese-buns.html#wprm-recipe-container-9232>
@@ -9,10 +9,10 @@
 - [ ]   3g sachet dry yeast
 - [ ]   1g sugar
 - [ ]   1g teaspoon salt
-- [ ] 50g milk
-- [ ] 60g water
+- [ ]  50g milk
+- [ ]  60g water
 - [ ]  20g butter
-- [ ] 50g grated cheese
+- [ ]  50g grated cheese
 
 >- rest 45minues
 >- divide into 4
