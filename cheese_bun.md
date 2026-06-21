@@ -5,12 +5,13 @@
 
 # Dough
 
-- [ ] 200g flour
-- [ ]   3g sachet dry yeast
-- [ ]   1g sugar
-- [ ]   1g teaspoon salt
 - [ ]  50g milk
 - [ ]  60g water
+- [ ]   1g sugar
+- [ ]   3g sachet dry yeast
+
+- [ ] 200g flour
+- [ ]   1g teaspoon salt
 - [ ]  20g butter
 - [ ]  50g grated cheese
 
