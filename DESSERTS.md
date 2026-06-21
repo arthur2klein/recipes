@@ -1,5 +1,6 @@
 # Desserts
 
+- [Banana curd](banana_curd.md)
 - [Caramel au beurre salé](caramel.md)
 - [Cinnamon Toast Crunch](cinnamon_toast_crunch.md)
 - [Dziriette](dziriette.md)
