@@ -18,7 +18,3 @@
 - [Qatayef](qatayef.md)
 - [Tamina](tamina.md)
 - [Tcharek el Ariane](tcharek_el_ariane.md)
-
-## Others
-
-- [Japanese Milk Bread](milk_bread.md)
