@@ -8,11 +8,11 @@
 >- slit skin
 >- 210°C 15min
 
-- [ ]  90g butter
-- [ ] 150g sugar
+- [ ]  60g butter
+- [ ] 100g sugar
 - [ ]      salt
 
-- [ ]   3  eggs
+- [ ]   2  eggs
 
 >- Blend all
 >- Medium heat 20min
