@@ -8,13 +8,13 @@
 >- slit skin
 >- 210°C 15min
 
-- [ ] 50g butter
-- [ ] 70g sugar
-- [ ]     salt
+- [ ]  60g butter
+- [ ] 100g sugar
+- [ ]      salt
 
-- [ ]  2  eggs
+- [ ]   2  eggs
 
 >- Blend all
 >- Medium heat 20min
 
-- [ ]     vanilla, orange blossom water, cinnamon
+- [ ]      vanilla, orange blossom water, cinnamon
