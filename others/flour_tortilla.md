@@ -1,4 +1,4 @@
-# Ideal Flour Tortillas
+# Flour Tortillas
 
 - [ ] 500g all-purpose flour (plus extra for dusting)
 - [ ] 10g fine salt
