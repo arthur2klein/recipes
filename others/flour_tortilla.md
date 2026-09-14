@@ -4,7 +4,7 @@
 - [ ] 10g fine salt
 - [ ] 10g baking powder
 
-- [ ] 90g unsalted butter, cold, cubed
+- [ ] 90g unsalted butter, cold, cubed OR 90g vegatable shortening OR 75g oil
 
 - [ ] 300ml warm water (about 40°C)
 
