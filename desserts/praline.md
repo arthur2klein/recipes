@@ -1,7 +1,7 @@
 # Praline
 
 > [!NOTE] Link
-> Main method: <https://www.theflavorbender.com/easy-praline-paste-recipe-almond-or-hazelnut-praline/>
+> <https://www.theflavorbender.com/easy-praline-paste-recipe-almond-or-hazelnut-praline/>
 
 - [ ] 180g  hazelnuts
 
