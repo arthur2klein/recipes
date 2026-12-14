@@ -6,7 +6,7 @@
 ## Knepfle
 
 - [ ]   1 oeufs
-- [ ]  52g eau
+- [ ]  31g eau
 - [ ] 100g farine
 - [ ]   2g huile
 - [ ] sel
